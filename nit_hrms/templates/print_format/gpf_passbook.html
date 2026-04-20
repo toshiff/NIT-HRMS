@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    margin: 30px;
+}
+
+.header {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.sub-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.details {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.details td {
+    padding: 5px 8px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    border: 1px solid #000;
+    padding: 6px;
+}
+
+.table th {
+    background: #f2f2f2;
+    text-align: center;
+}
+
+.amount {
+    text-align: right;
+}
+
+.footer {
+    margin-top: 40px;
+    text-align: right;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div class="sub-header">
+    GENERAL PROVIDENT FUND STATEMENT<br>
+    Period:
+    {{ frappe.utils.formatdate(from_date) }}
+    to
+    {{ frappe.utils.formatdate(to_date) }}
+</div>
+
+
+
+<!-- ================= EMPLOYEE DETAILS ================= -->
+
+<table class="details">
+    <tr>
+        <td><b>Employee ID:</b> {{ employee.name }}</td>
+        <td><b>Account No:</b> {{ employee.custom_gpf_account_number or "" }}</td>
+    </tr>
+
+    <tr>
+        <td><b>Name:</b> {{ employee.employee_name }}</td>
+        <td><b>Department:</b> {{ employee.department or "" }}</td>
+    </tr>
+
+    <tr>
+        <td><b>Designation:</b> {{ employee.designation or "" }}</td>
+        <td><b>Office:</b> {{ employee.company or "" }}</td>
+    </tr>
+</table>
+
+
+<!-- ================= PASSBOOK TABLE ================= -->
+
+<table class="table">
+    <tr>
+        <th>Date</th>
+        <th>Transaction</th>
+        <th>Addition (₹)</th>
+        <th>Deduction (₹)</th>
+        <th>Balance (₹)</th>
+    </tr>
+
+    {% for row in transactions %}
+
+    <tr>
+        <td>{{ row.posting_date }}</td>
+        <td>{{ row.transaction_type }}</td>
+        <td class="amount">{{ row.addition }}</td>
+        <td class="amount">{{ row.deduction }}</td>
+        <td class="amount">{{ row.balance }}</td>
+    </tr>
+
+    {% endfor %}
+</table>
+
+
+<br>
+
+<!-- ================= SUMMARY ================= -->
+
+<table class="details">
+    <tr>
+        <td><b>Opening Balance:</b> ₹ {{ opening_balance }}</td>
+    </tr>
+
+    <tr>
+        <td><b>Interest Credited:</b> ₹ {{ interest }}</td>
+    </tr>
+
+    <tr>
+        <td><b>Closing Balance:</b> ₹ {{ closing_balance }}</td>
+    </tr>
+</table>
+
+
+<!-- ================= FOOTER ================= -->
+
+<div class="footer">
+    Accounts Officer<br>
+    (Computer Generated Statement)
+</div>
+
+
+</body>
+</html>

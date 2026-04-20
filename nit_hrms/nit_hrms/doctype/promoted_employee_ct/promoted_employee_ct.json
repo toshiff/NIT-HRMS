@@ -1,0 +1,270 @@
+{
+ "actions": [],
+ "creation": "2026-01-19 15:05:59.077802",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "employee_current_details_section",
+  "employee",
+  "employee_number",
+  "current_division",
+  "column_break_emkp",
+  "employee_name",
+  "gender",
+  "current_grade",
+  "column_break_cmlg",
+  "date_of_joining",
+  "date_of_retirement",
+  "current_department",
+  "column_break_exuy",
+  "service_year",
+  "current_designation",
+  "current_salary_structure",
+  "section_break_yizi",
+  "allotted_division",
+  "allotted_department",
+  "allotted_salary_structure",
+  "column_break_wqgi",
+  "allotted_designation",
+  "allotted_grade",
+  "column_break_kvqb",
+  "action",
+  "effective_date",
+  "column_break_auhd",
+  "increment_type",
+  "increment_given",
+  "section_break_xgri",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee_current_details_section",
+   "fieldtype": "Section Break",
+   "label": "Current Details"
+  },
+  {
+   "columns": 2,
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fetch_from": "employee.employee_number",
+   "fieldname": "employee_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Number",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "current_division",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Current Division",
+   "options": "Division",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_emkp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Link",
+   "label": "Gender",
+   "options": "Gender",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "current_grade",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Current Grade",
+   "options": "Employee Grade",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cmlg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date_of_joining",
+   "fieldtype": "Date",
+   "label": "Date of Joining",
+   "read_only": 1
+  },
+  {
+   "fieldname": "date_of_retirement",
+   "fieldtype": "Date",
+   "label": "Date Of Retirement",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fetch_from": "employee.department",
+   "fieldname": "current_department",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Current Department",
+   "options": "Department",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_exuy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "service_year",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Service year",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fetch_from": "employee.designation",
+   "fieldname": "current_designation",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Current Designation",
+   "options": "Designation",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_salary_structure",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Current Salary Structure",
+   "options": "Salary Structure",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_yizi",
+   "fieldtype": "Section Break",
+   "label": "Proposed Details"
+  },
+  {
+   "columns": 1,
+   "fieldname": "allotted_division",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Allotted Division",
+   "options": "Division",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "allotted_department",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Allotted Department",
+   "options": "Department",
+   "read_only": 1
+  },
+  {
+   "fieldname": "allotted_salary_structure",
+   "fieldtype": "Link",
+   "label": "Allotted Salary Structure",
+   "options": "Salary Structure",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wqgi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "allotted_designation",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Allotted Designation",
+   "options": "Designation",
+   "read_only": 1
+  },
+  {
+   "fieldname": "allotted_grade",
+   "fieldtype": "Link",
+   "label": "Allotted Grade",
+   "options": "Employee Grade",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_kvqb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "action",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Action",
+   "options": "\nScale Upgradation (Increment only)\nDesignation Change (Promotion)\nDesignation Change + Increment\nRejected / Hold",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Effective Date",
+   "mandatory_depends_on": "eval:(!doc.__islocal)"
+  },
+  {
+   "fieldname": "column_break_auhd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "increment_type",
+   "fieldtype": "Select",
+   "label": "Increment Type",
+   "options": "\nAmount\nPercent",
+   "read_only": 1
+  },
+  {
+   "fieldname": "increment_given",
+   "fieldtype": "Float",
+   "label": "Increment Given",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_xgri",
+   "fieldtype": "Section Break",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-19 16:29:44.769209",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Promoted Employee CT",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

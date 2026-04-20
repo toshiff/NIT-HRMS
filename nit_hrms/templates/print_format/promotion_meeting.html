@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+
+<style>
+
+/* ================= PAGE ================= */
+
+body {
+    font-family: "Times New Roman", serif;
+    font-size: 13px;
+    line-height: 1.4;
+
+    margin: 8px;        /* ⭐ reduced margin */
+    border: 1px solid #000;   /* ⭐ thinner border */
+    padding: 12px;
+
+    position: relative;
+}
+
+/* ================= WATERMARK ================= */
+
+.watermark {
+    position: fixed;
+    top: 40%;
+    left: 20%;
+    font-size: 110px;
+    color: rgba(255,0,0,0.07);
+    transform: rotate(-30deg);
+    z-index: 0;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    text-align: center;
+    border-bottom: 1px solid #000;
+    padding-bottom: 6px;
+}
+
+.logo { height: 60px; }
+
+.org-name {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.org-sub { font-size: 11px; }
+
+/* ================= META ================= */
+
+.meta {
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+.meta span {
+    display: inline-block;
+    width: 48%;
+}
+
+/* ================= TITLE ================= */
+
+.title {
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 12px;
+    text-decoration: underline;
+}
+
+.version {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* ================= SECTION ================= */
+
+h3 {
+    margin-top: 14px;
+    margin-bottom: 4px;
+    text-decoration: underline;
+}
+
+/* ================= TABLE ================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 4px;
+
+    table-layout: auto;  /* ⭐ changed from fixed */
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 4px;
+    vertical-align: top;
+
+    word-break: normal;   /* ⭐ prevent ugly splitting */
+    overflow-wrap: break-word;
+}
+
+/* Header repeat on new page */
+thead { display: table-header-group; }
+
+tr { page-break-inside: avoid; }
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Links */
+a {
+    color: #0000EE;
+    text-decoration: underline;
+}
+
+/* Page break */
+.page-break { page-break-before: always; }
+
+</style>
+</head>
+
+<body>
+
+{% if doc.workflow_state != "Approved" %}
+<div class="watermark">DRAFT</div>
+{% endif %}
+
+<!-- ================= HEADER ================= -->
+
+<div class="header">
+
+    <img src="/assets/nit_theme/images/NIT/nit_logo.png" class="logo"><br>
+
+    <div class="org-name">NAGPUR IMPROVEMENT TRUST</div>
+
+    <div class="org-sub">
+        (Local Planning Authority constituted under Urban Development Department Govt. of Maharashtra)<br>
+        Established Under N.I.T Act 1936<br>
+        Station Road, Sadar, Nagpur - 440 001
+    </div>
+
+</div>
+
+<!-- ================= META ================= -->
+
+<div class="meta">
+    <span><b>Meeting ID:</b> {{ doc.name }}</span>
+
+    <span style="text-align:right;">
+        <b>Date:</b>
+        {{ frappe.utils.formatdate(doc.creation, "dd/MM/yyyy") }}
+    </span>
+</div>
+
+<!-- ================= TITLE ================= -->
+
+<div class="title">PROMOTION MEETING REPORT</div>
+
+<div class="version">
+{% if doc.workflow_state == "Approved" %}
+    <span style="color:green;">APPROVED VERSION</span>
+{% else %}
+    <span style="color:red;">DRAFT VERSION</span>
+{% endif %}
+</div>
+
+
+<!-- ================= 1. PROMOTION DETAILS ================= -->
+
+<h3>1. Promotion Details</h3>
+
+<table>
+<tr><th style="width:35%">Organization</th><td>{{ doc.company or "" }}</td></tr>
+<tr><th>Promotion Cycle</th><td>{{ doc.promotion_cycle_name or "" }}</td></tr>
+<tr><th>Promotion Year</th><td>{{ doc.promotion_cycle_year or "" }}</td></tr>
+<tr>
+<th>Effective Date</th>
+<td>{{ frappe.utils.formatdate(doc.effective_date) if doc.effective_date else "" }}</td>
+</tr>
+</table>
+
+
+<!-- ================= 2. SHORTLISTED EMPLOYEES ================= -->
+
+<h3>2. Shortlisted Employees</h3>
+
+<table>
+<thead>
+<tr>
+<th style="width:4%">No.</th>
+<th style="width:14%">Name</th>
+<th style="width:14%">Current Dept</th>
+<th style="width:14%">Current Desig</th>
+<th style="width:10%">Grade</th>
+<th style="width:14%">Proposed Desig</th>
+<th style="width:14%">Proposed Dept</th>
+<th style="width:10%">Proposed Grade</th>
+<th style="width:10%">Decision</th>
+</tr>
+</thead>
+
+<tbody>
+{% for row in doc.shortlisted_employees %}
+<tr>
+<td>{{ loop.index }}</td>
+<td>{{ row.employee_name or "" }}</td>
+<td>{{ row.current_department or "" }}</td>
+<td>{{ row.current_designation or "" }}</td>
+<td>{{ row.current_grade or "" }}</td>
+<td>{{ row.proposed_designation or "" }}</td>
+<td>{{ row.proposed_department or "" }}</td>
+<td>{{ row.proposed_grade or "" }}</td>
+<td>{{ row.committee_decision or "" }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+
+
+<!-- ================= 3. MEMBERS ================= -->
+
+<h3>3. Members</h3>
+
+<table>
+<thead>
+<tr>
+<th style="width:6%">No.</th>
+<th style="width:18%">Employee ID</th>
+<th style="width:28%">Member Name</th>
+<th style="width:24%">Designation</th>
+<th style="width:24%">Department</th>
+</tr>
+</thead>
+
+<tbody>
+{% for m in doc.members %}
+<tr>
+<td>{{ loop.index }}</td>
+<td>{{ m.employee or "" }}</td>
+<td>{{ m.employee_name or "" }}</td>
+<td>{{ m.designation or "" }}</td>
+<td>{{ m.department or "" }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+
+
+<!-- ================= 4. MOM ================= -->
+
+<h3>4. Minutes of Meeting (MOM)</h3>
+
+{% if doc.minutes_of_meeting %}
+<p>
+<b>MOM Document:</b>
+<a href="{{ doc.minutes_of_meeting }}" target="_blank">
+    View / Download MOM
+</a>
+</p>
+{% else %}
+<p>No MOM attached.</p>
+{% endif %}
+
+
+<!-- ================= 5. CHARTS ================= -->
+
+<h3>5. Charts</h3>
+
+{% if doc.chart %}
+<p>
+<b>MOM Document:</b>
+<a href="{{ doc.chart }}" target="_blank">
+    View / Download Chart
+</a>
+</p>
+{% else %}
+<p>No charts attached.</p>
+{% endif %}
+
+</body>
+</html>

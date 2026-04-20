@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2026-02-10 17:32:38.967437",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-02-10 17:32:38.967437",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "salary-slip-bulk-dow",
+ "owner": "Administrator",
+ "page_name": "salary-slip-bulk-dow",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Salary Slip Bulk Download"
+}

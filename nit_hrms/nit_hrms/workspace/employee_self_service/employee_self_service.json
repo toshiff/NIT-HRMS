@@ -1,0 +1,37 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"e30NcTBNQK\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Employee Self Service</span>\",\"col\":12}},{\"id\":\"OrB8fi5iwR\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Employee View\",\"col\":12}}]",
+ "creation": "2026-02-04 11:49:00.664366",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Employee View",
+   "label": "Employee View"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Employee Self Service",
+ "links": [],
+ "modified": "2026-02-12 13:32:38.566589",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Employee Self Service",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Employee"
+  }
+ ],
+ "sequence_id": 44.0,
+ "shortcuts": [],
+ "title": "Employee Self Service"
+}

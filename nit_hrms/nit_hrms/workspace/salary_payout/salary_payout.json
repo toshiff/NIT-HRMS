@@ -1,0 +1,288 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"jvTZ8RvO42\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Your Shortcuts</b></span>\",\"col\":12}},{\"id\":\"hNVIisuaFR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Salary Slip\",\"col\":3}},{\"id\":\"6XUIWHJ3jI\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Payroll Entry\",\"col\":3}},{\"id\":\"yjIBi3GMoo\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Salary Register\",\"col\":3}},{\"id\":\"AVP7v_5MLG\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"GPF Report\",\"col\":3}},{\"id\":\"ORKhwX-uqw\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"gGURwviUAZ\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Transactions &amp; Reports</b></span>\",\"col\":12}},{\"id\":\"U-jv2v4nCv\",\"type\":\"card\",\"data\":{\"card_name\":\"Payroll\",\"col\":4}},{\"id\":\"eNZuk6i-jy\",\"type\":\"card\",\"data\":{\"card_name\":\"Payroll Reports\",\"col\":4}},{\"id\":\"ll91Zs2cbx\",\"type\":\"card\",\"data\":{\"card_name\":\"Deduction Reports\",\"col\":4}}]",
+ "creation": "2022-08-20 16:43:32.769568",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "income",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Salary Payout",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Deduction Reports",
+   "link_count": 3,
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Provident Fund Deductions",
+   "link_count": 0,
+   "link_to": "Provident Fund Deductions",
+   "link_type": "Report",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Professional Tax Deductions",
+   "link_count": 0,
+   "link_to": "Professional Tax Deductions",
+   "link_type": "Report",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Income Tax Deductions",
+   "link_count": 0,
+   "link_to": "Income Tax Deductions",
+   "link_type": "Report",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payroll Reports",
+   "link_count": 6,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Salary Register",
+   "link_count": 0,
+   "link_to": "salary-register",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Trust Society Report",
+   "link_count": 0,
+   "link_to": "trust-society",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Bank Remittance",
+   "link_count": 0,
+   "link_to": "Bank Remittance",
+   "link_type": "Report",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Salary Payments Based On Payment Mode",
+   "link_count": 0,
+   "link_to": "Salary Payments Based On Payment Mode",
+   "link_type": "Report",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Salary Payments via ECS",
+   "link_count": 0,
+   "link_to": "Salary Payments via ECS",
+   "link_type": "Report",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Income Tax Computation",
+   "link_count": 0,
+   "link_to": "Income Tax Computation",
+   "link_type": "Report",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payroll",
+   "link_count": 7,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Salary Structure Assignment",
+   "link_count": 0,
+   "link_to": "Salary Structure Assignment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bulk Salary Structure Assignment",
+   "link_count": 0,
+   "link_to": "Bulk Salary Structure Assignment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Salary Slip",
+   "link_count": 0,
+   "link_to": "Salary Slip",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payroll Entry",
+   "link_count": 0,
+   "link_to": "Payroll Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Salary Withholding",
+   "link_count": 0,
+   "link_to": "Salary Withholding",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Upload Trust Society Contribution",
+   "link_count": 0,
+   "link_to": "bulk-additional-sala",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bulk Pay Fixation Tool",
+   "link_count": 0,
+   "link_to": "Bulk Pay Fixation Tool",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-04-06 16:46:49.891551",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Salary Payout",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "HR",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 10.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "GPF Report",
+   "link_to": "gpf-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "format": "{} Draft",
+   "label": "Salary Slip",
+   "link_to": "Salary Slip",
+   "stats_filter": "{\"status\":[\"=\",\"Draft\"]}",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Salary Register",
+   "link_to": "Salary Register",
+   "report_ref_doctype": "Salary Slip",
+   "type": "Report"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "format": "{} Draft",
+   "label": "Payroll Entry",
+   "link_to": "Payroll Entry",
+   "stats_filter": "{\"status\":[\"=\",\"Draft\"]}",
+   "type": "DocType"
+  }
+ ],
+ "title": "Salary Payout"
+}

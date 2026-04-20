@@ -1,0 +1,65 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-21 10:09:16.317672",
+  "name": "Forward to Establishment Officer",
+  "workflow_action_name": "Forward to Establishment Officer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-21 10:12:12.123788",
+  "name": "Forward to Executive Officer",
+  "workflow_action_name": "Forward to Executive Officer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-21 10:14:26.918918",
+  "name": "Forward to General Manager",
+  "workflow_action_name": "Forward to General Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-21 10:16:31.784849",
+  "name": "Forward to Chairman",
+  "workflow_action_name": "Forward to Chairman"
+ },
+  {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-21 10:16:31.784849",
+  "name": "Forward to Assistant Establishment Officer",
+  "workflow_action_name": "Forward to Assistant Establishment Officer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-12 15:28:59.493713",
+  "name": "Send to Employee",
+  "workflow_action_name": "Send to Employee"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-12 15:29:50.365411",
+  "name": "Forward to Reporting Officer",
+  "workflow_action_name": "Forward to Reporting Officer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-13 13:29:50.365411",
+  "name": "Forward to Reviewing Officer",
+  "workflow_action_name": "Forward to Reviewing Officer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-01-12 15:31:07.787539",
+  "name": "Complete Appraisal",
+  "workflow_action_name": "Complete Appraisal"
+ }
+]

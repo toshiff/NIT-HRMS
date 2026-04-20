@@ -1,0 +1,150 @@
+{
+ "actions": [],
+ "autoname": "WO-.#####",
+ "creation": "2026-01-19 14:42:56.267929",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "column_break_hmeg",
+  "employee_promotion_cycle",
+  "promotion_cycle_name",
+  "column_break_tfdx",
+  "promotion_cycle_year",
+  "column_break_balq",
+  "effective_date",
+  "section_break_wblj",
+  "remarks",
+  "remarks_by_approvers",
+  "section_break_ausc",
+  "hrms_approval_workflow_track",
+  "promoted_employee_tab",
+  "shortlisted_emp_excel",
+  "promoted_employees"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employee_promotion_cycle",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Employee Promotion Cycle",
+   "options": "Employee Promotion Cycle",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "employee_promotion_cycle.promotion_cycle_year",
+   "fetch_if_empty": 1,
+   "fieldname": "promotion_cycle_year",
+   "fieldtype": "Link",
+   "label": "Promotion Cycle Year",
+   "options": "Fiscal Year",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "employee_promotion_cycle.promotion_cycle_name",
+   "fetch_if_empty": 1,
+   "fieldname": "promotion_cycle_name",
+   "fieldtype": "Data",
+   "label": "Promotion Cycle Name",
+   "read_only": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "label": "Work Order Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remarks_by_approvers",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "remarks_by_approvers"
+  },
+  {
+   "fieldname": "hrms_approval_workflow_track",
+   "fieldtype": "Table",
+   "label": "hrms_approval_workflow_track",
+   "options": "HRMS Approval Workflow Track"
+  },
+  {
+   "fieldname": "column_break_hmeg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_tfdx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_balq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_wblj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_ausc",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "promoted_employee_tab",
+   "fieldtype": "Tab Break",
+   "label": "Promoted Employee"
+  },
+  {
+   "fieldname": "promoted_employees",
+   "fieldtype": "Table",
+   "label": "Promoted Employees",
+   "options": "Promoted Employee CT"
+  },
+  {
+   "fieldname": "shortlisted_emp_excel",
+   "fieldtype": "Button",
+   "label": "Export to Excel"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-19 16:24:40.107554",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Employee Promotion Work Order",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "promotion_cycle_name"
+}

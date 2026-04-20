@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "ASS.####",
+ "creation": "2026-03-25 10:07:07.401681",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "oracle_host",
+  "oracle_service_name",
+  "oracle_sid",
+  "oracle_password",
+  "last_sync_date",
+  "start_date",
+  "end_date",
+  "column_break_yodl",
+  "oracle_port",
+  "oracle_user",
+  "late_time",
+  "max_days_per_run"
+ ],
+ "fields": [
+  {
+   "fieldname": "oracle_host",
+   "fieldtype": "Data",
+   "label": "Oracle Host"
+  },
+  {
+   "fieldname": "column_break_yodl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "oracle_port",
+   "fieldtype": "Data",
+   "label": "Oracle Port"
+  },
+  {
+   "fieldname": "oracle_password",
+   "fieldtype": "Password",
+   "label": "Oracle Password"
+  },
+  {
+   "fieldname": "last_sync_date",
+   "fieldtype": "Date",
+   "label": "Last Sync Date"
+  },
+  {
+   "fieldname": "oracle_user",
+   "fieldtype": "Data",
+   "label": "Oracle User"
+  },
+  {
+   "fieldname": "late_time",
+   "fieldtype": "Data",
+   "label": "Late Time"
+  },
+  {
+   "fieldname": "max_days_per_run",
+   "fieldtype": "Int",
+   "label": "Max Days Per Run"
+  },
+  {
+   "fieldname": "oracle_service_name",
+   "fieldtype": "Data",
+   "label": "Oracle Service Name"
+  },
+  {
+   "fieldname": "oracle_sid",
+   "fieldtype": "Data",
+   "label": "Oracle SID"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date"
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-03-28 15:58:20.751045",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Attendance Sync Settings",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

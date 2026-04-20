@@ -1,0 +1,362 @@
+{
+ "actions": [],
+ "autoname": "EPL-.#####",
+ "creation": "2026-01-16 11:31:52.400654",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "promotion_cycle_details_tab",
+  "promotion_details_section",
+  "company",
+  "column_break_wmmj",
+  "promotion_cycle_name",
+  "column_break_pppu",
+  "promotion_cycle_year",
+  "column_break_zovi",
+  "effective_date",
+  "employee_search_filter_section",
+  "department",
+  "column_break_qfva",
+  "designation",
+  "column_break_ekzq",
+  "grade",
+  "column_break_vlhi",
+  "pay_scale",
+  "section_break_joee",
+  "get_details",
+  "column_break_wwql",
+  "column_break_jznk",
+  "column_break_shqp",
+  "column_break_xyvc",
+  "column_break_blkx",
+  "move",
+  "active_emp_excel",
+  "section_break_yjzb",
+  "active_employee_details",
+  "shortlisted_employees_tab",
+  "shortlisted_emp_excel",
+  "shortlisted_employees",
+  "section_break_vsca",
+  "remarks_by_approvers",
+  "remarks",
+  "approval_attachment_section",
+  "hrms_approval_workflow_track",
+  "section_break_zqmh",
+  "column_break_zfvr",
+  "column_break_vubr",
+  "column_break_gilg",
+  "action_button",
+  "column_break_dhmp",
+  "column_break_qxzc"
+ ],
+ "fields": [
+  {
+   "fieldname": "promotion_cycle_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Promotion Cycle Details"
+  },
+  {
+   "fieldname": "promotion_details_section",
+   "fieldtype": "Section Break",
+   "label": "Promotion Details"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company"
+  },
+  {
+   "fieldname": "column_break_wmmj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "promotion_cycle_name",
+   "fieldtype": "Data",
+   "label": "Promotion Cycle Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_pppu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "promotion_cycle_year",
+   "fieldtype": "Link",
+   "label": "Promotion Cycle Year",
+   "options": "Fiscal Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_zovi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "label": "Effective Date"
+  },
+  {
+   "fieldname": "employee_search_filter_section",
+   "fieldtype": "Section Break",
+   "label": "Employee Search Filter"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "column_break_qfva",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "label": "Designation",
+   "options": "Designation"
+  },
+  {
+   "fieldname": "column_break_ekzq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "label": "Grade",
+   "options": "Employee Grade"
+  },
+  {
+   "fieldname": "column_break_vlhi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_joee",
+   "fieldtype": "Section Break",
+   "label": "Employee List"
+  },
+  {
+   "fieldname": "get_details",
+   "fieldtype": "Button",
+   "label": "Get Details"
+  },
+  {
+   "fieldname": "column_break_wwql",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jznk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_shqp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_xyvc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_blkx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "move",
+   "fieldtype": "Button",
+   "label": "Move"
+  },
+  {
+   "fieldname": "section_break_yjzb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "active_employee_details",
+   "fieldtype": "Table",
+   "label": "Active Employee Details",
+   "options": "Active Employee CT"
+  },
+  {
+   "fieldname": "shortlisted_employees_tab",
+   "fieldtype": "Tab Break",
+   "label": "Shortlisted Employees"
+  },
+  {
+   "fieldname": "shortlisted_employees",
+   "fieldtype": "Table",
+   "label": "Shortlisted Employees",
+   "options": "Promotion Candidate CT"
+  },
+  {
+   "fieldname": "pay_scale",
+   "fieldtype": "Link",
+   "label": "Pay Scale",
+   "options": "Pay Scale"
+  },
+  {
+   "fieldname": "approval_attachment_section",
+   "fieldtype": "Section Break",
+   "label": "Approval Attachment"
+  },
+  {
+   "fieldname": "section_break_vsca",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks_by_approvers",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "remarks_by_approvers"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks",
+   "reqd": 1
+  },
+  {
+   "fieldname": "hrms_approval_workflow_track",
+   "fieldtype": "Table",
+   "hidden": 1,
+   "label": "Approval Attachment",
+   "options": "HRMS Approval Workflow Track"
+  },
+  {
+   "fieldname": "active_emp_excel",
+   "fieldtype": "Button",
+   "label": "Export to Excel"
+  },
+  {
+   "fieldname": "shortlisted_emp_excel",
+   "fieldtype": "Button",
+   "label": "Export to Excel"
+  },
+  {
+   "fieldname": "section_break_zqmh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_zfvr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vubr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_gilg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_button",
+   "fieldtype": "Button",
+   "label": "Action"
+  },
+  {
+   "fieldname": "column_break_dhmp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qxzc",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-06 15:24:32.567420",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "NIT Employee Promotion",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HRMS Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Assistant Establishment Officer",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Establishment Officer",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HRMS Executive Officer",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HRMS General Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HRMS Chairman",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "promotion_cycle_name"
+}

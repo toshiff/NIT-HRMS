@@ -1,0 +1,48 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-12 10:36:14.675329",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "points",
+  "reporting_officer",
+  "review_officer"
+ ],
+ "fields": [
+  {
+   "fieldname": "points",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Points"
+  },
+  {
+   "fieldname": "reporting_officer",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Reporting Officer"
+  },
+  {
+   "fieldname": "review_officer",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Review Officer"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-12 10:43:27.157607",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Work Completion 40",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

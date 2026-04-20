@@ -1,0 +1,118 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "GPFL.#########",
+ "creation": "2026-02-16 10:24:50.065885",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee_id",
+  "amount_currency",
+  "column_break_ycyu",
+  "posting_date",
+  "balance",
+  "column_break_goix",
+  "transaction_type",
+  "references_section",
+  "reference_doctype",
+  "column_break_chxh",
+  "reference_name",
+  "section_break_kbbq",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee_id",
+   "fieldtype": "Link",
+   "label": "Employee ID",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "amount_currency",
+   "fieldtype": "Currency",
+   "label": "Amount Currency"
+  },
+  {
+   "fieldname": "column_break_ycyu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date\t"
+  },
+  {
+   "fieldname": "column_break_goix",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transaction_type",
+   "fieldtype": "Select",
+   "label": "Transaction Type",
+   "options": "\nOpening Balance\nSubscription\nEmployer Contribution\nInterest Credit\nRefundable Advance\nAdvance Recovery\nNon-Refundable Withdrawal\nFinal Settlement\nTransfer In\nTransfer Out\nCorrection (+)\nCorrection (-)"
+  },
+  {
+   "fieldname": "references_section",
+   "fieldtype": "Section Break",
+   "label": "References"
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "label": "Reference Doctype",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "column_break_chxh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_kbbq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "reference_name",
+   "fieldtype": "Dynamic Link",
+   "label": "Reference Name",
+   "options": "reference_doctype"
+  },
+  {
+   "fieldname": "balance",
+   "fieldtype": "Currency",
+   "label": "Balance "
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-17 11:00:50.138798",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "HRMS GPF Ledger",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

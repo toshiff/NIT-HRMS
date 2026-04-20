@@ -1,0 +1,109 @@
+[
+{
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-12 14:46:40.204587",
+  "name": "Establishment Officer",
+  "restrict_to_domain": null,
+  "role_name": "Establishment Officer",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-12 14:46:40.204587",
+  "name": "Reporting Officer",
+  "restrict_to_domain": null,
+  "role_name": "Reporting Officer",
+  "two_factor_auth": 0
+ },
+  {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-12 14:46:40.204587",
+  "name": "Reviewing Officer",
+  "restrict_to_domain": null,
+  "role_name": "Reviewing Officer",
+  "two_factor_auth": 0
+ },
+  {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-21 10:46:40.204587",
+  "name": "Assistant Establishment Officer",
+  "restrict_to_domain": null,
+  "role_name": "Assistant Establishment Officer",
+  "two_factor_auth": 0
+ },
+   {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-21 10:46:40.204587",
+  "name": "HRMS Executive Officer",
+  "restrict_to_domain": null,
+  "role_name": "HRMS Executive Officer",
+  "two_factor_auth": 0
+ },
+   {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-21 10:46:40.204587",
+  "name": "HRMS General Manager",
+  "restrict_to_domain": null,
+  "role_name": "HRMS General Manager",
+  "two_factor_auth": 0
+ },
+   {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-21 10:46:40.204587",
+  "name": "HRMS Chairman",
+  "restrict_to_domain": null,
+  "role_name": "HRMS Chairman",
+  "two_factor_auth": 0
+ },
+    {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-01-21 10:46:40.204587",
+  "name": "HRMS Clerk",
+  "restrict_to_domain": null,
+  "role_name": "HRMS Clerk",
+  "two_factor_auth": 0
+ }
+
+
+
+]

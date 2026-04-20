@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "creation": "2026-01-15 10:18:46.163886",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_wlqs",
+  "method",
+  "error_type",
+  "primary_id",
+  "column_break_glym",
+  "error"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_wlqs",
+   "fieldtype": "Section Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "method",
+   "fieldtype": "Data",
+   "label": "Method"
+  },
+  {
+   "fieldname": "error_type",
+   "fieldtype": "Select",
+   "label": "Error Type",
+   "options": "Method"
+  },
+  {
+   "fieldname": "primary_id",
+   "fieldtype": "Data",
+   "label": "Primary ID"
+  },
+  {
+   "fieldname": "column_break_glym",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "error",
+   "fieldtype": "Code",
+   "label": "Error"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-15 10:18:46.163886",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "NIT HRMS Error Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "primary_id"
+}

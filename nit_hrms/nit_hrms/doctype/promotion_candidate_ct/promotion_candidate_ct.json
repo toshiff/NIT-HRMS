@@ -1,0 +1,264 @@
+{
+ "actions": [],
+ "creation": "2026-01-15 21:25:12.126049",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "employee_current_details_section",
+  "employee",
+  "employee_number",
+  "employee_name",
+  "column_break_emkp",
+  "current_department",
+  "current_designation",
+  "current_salary_structure",
+  "column_break_cmlg",
+  "current_division",
+  "current_grade",
+  "gender",
+  "column_break_exuy",
+  "date_of_joining",
+  "date_of_retirement",
+  "service_year",
+  "section_break_yizi",
+  "proposed_department",
+  "proposed_designation",
+  "proposed_grade",
+  "column_break_wqgi",
+  "proposed_division",
+  "proposed_action",
+  "proposed_salary_structure",
+  "column_break_kvqb",
+  "committee_decision",
+  "authority_decision",
+  "column_break_auhd",
+  "proposed_increment_type",
+  "proposed_increment",
+  "section_break_xgri",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee_current_details_section",
+   "fieldtype": "Section Break",
+   "label": "Current Details"
+  },
+  {
+   "columns": 2,
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fetch_from": "employee.employee_number",
+   "fieldname": "employee_number",
+   "fieldtype": "Data",
+   "label": "Employee Number",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_emkp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Link",
+   "label": "Gender",
+   "options": "Gender",
+   "read_only": 1
+  },
+  {
+   "fieldname": "date_of_joining",
+   "fieldtype": "Date",
+   "label": "Date of Joining",
+   "read_only": 1
+  },
+  {
+   "fieldname": "date_of_retirement",
+   "fieldtype": "Date",
+   "label": "Date Of Retirement",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_xgri",
+   "fieldtype": "Section Break",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "columns": 2,
+   "fetch_from": "employee.department",
+   "fieldname": "current_department",
+   "fieldtype": "Link",
+   "label": "Current Department",
+   "options": "Department",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fetch_from": "employee.designation",
+   "fieldname": "current_designation",
+   "fieldtype": "Link",
+   "label": "Current Designation",
+   "options": "Designation",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "current_grade",
+   "fieldtype": "Link",
+   "label": "Current Grade",
+   "options": "Employee Grade",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_salary_structure",
+   "fieldtype": "Link",
+   "label": "Current Salary Structure",
+   "options": "Salary Structure",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cmlg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "current_division",
+   "fieldtype": "Link",
+   "label": "Current Division",
+   "options": "Division",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_exuy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "service_year",
+   "fieldtype": "Int",
+   "label": "Service year",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_yizi",
+   "fieldtype": "Section Break",
+   "label": "Proposed Details"
+  },
+  {
+   "columns": 2,
+   "fieldname": "proposed_action",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Proposed Action",
+   "options": "\nScale Upgradation (Increment only)\nDesignation Change (Promotion)\nDesignation Change + Increment\nRejected / Hold"
+  },
+  {
+   "fieldname": "proposed_grade",
+   "fieldtype": "Link",
+   "label": "Proposed Grade",
+   "options": "Employee Grade"
+  },
+  {
+   "columns": 1,
+   "fieldname": "committee_decision",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Committee Decision",
+   "options": "\nApproved\nRejected\nHold"
+  },
+  {
+   "fieldname": "column_break_wqgi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "proposed_designation",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Proposed Designation",
+   "options": "Designation"
+  },
+  {
+   "fieldname": "proposed_increment_type",
+   "fieldtype": "Select",
+   "label": "Proposed Increment Type",
+   "options": "\nAmount\nPercent"
+  },
+  {
+   "columns": 1,
+   "fieldname": "authority_decision",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Authority Decision",
+   "options": "\nApproved\nRejected"
+  },
+  {
+   "fieldname": "column_break_kvqb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 2,
+   "fieldname": "proposed_department",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Proposed Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "proposed_increment",
+   "fieldtype": "Float",
+   "label": "Proposed Increment"
+  },
+  {
+   "fieldname": "column_break_auhd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "proposed_division",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Proposed Division",
+   "options": "Division"
+  },
+  {
+   "fieldname": "proposed_salary_structure",
+   "fieldtype": "Link",
+   "label": "Proposed Salary Structure",
+   "options": "Salary Structure"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-16 20:50:28.995875",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Promotion Candidate CT",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,292 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "EPNOC.#####",
+ "creation": "2026-01-30 10:27:45.497364",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee_details_section",
+  "employee_id",
+  "date_of_joining",
+  "column_break_qwai",
+  "employee_name",
+  "nationality",
+  "column_break_sswj",
+  "department",
+  "company",
+  "column_break_dqhp",
+  "designation",
+  "date_of_request",
+  "passport_details_section",
+  "type_of_application",
+  "photo",
+  "column_break_aecr",
+  "passport_office",
+  "section_break_dyon",
+  "purpose",
+  "service_verification_section",
+  "employee_id_card_no",
+  "column_break_stlp",
+  "vigilance_disciplinary",
+  "section_break_fhii",
+  "vigilance_details",
+  "organization_objection",
+  "remarks_section",
+  "remarks",
+  "section_break_guiv",
+  "hrms_approval_workflow_track",
+  "remarks_by_approvers",
+  "certificate_generated"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee_details_section",
+   "fieldtype": "Section Break",
+   "label": "Employee Details"
+  },
+  {
+   "fieldname": "employee_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee ID",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "column_break_qwai",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee_id.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name"
+  },
+  {
+   "fieldname": "column_break_sswj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_dqhp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee_id.department",
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fetch_from": "employee_id.designation",
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "label": "Designation",
+   "options": "Designation"
+  },
+  {
+   "fetch_from": "employee_id.date_of_joining",
+   "fieldname": "date_of_joining",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date of Joining"
+  },
+  {
+   "default": "Indian",
+   "fieldname": "nationality",
+   "fieldtype": "Data",
+   "label": "Nationality"
+  },
+  {
+   "fieldname": "passport_details_section",
+   "fieldtype": "Section Break",
+   "label": "Passport Details"
+  },
+  {
+   "fieldname": "type_of_application",
+   "fieldtype": "Select",
+   "label": "Type of Application",
+   "options": "\nFresh\nReissue"
+  },
+  {
+   "fieldname": "column_break_aecr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "passport_office",
+   "fieldtype": "Data",
+   "label": "Passport Office"
+  },
+  {
+   "fieldname": "section_break_dyon",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "purpose",
+   "fieldtype": "Small Text",
+   "label": "Purpose"
+  },
+  {
+   "fieldname": "service_verification_section",
+   "fieldtype": "Section Break",
+   "label": "Service Verification"
+  },
+  {
+   "fieldname": "employee_id_card_no",
+   "fieldtype": "Data",
+   "label": "Employee ID Card No"
+  },
+  {
+   "fieldname": "column_break_stlp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vigilance_disciplinary",
+   "fieldtype": "Select",
+   "label": "Whether any vigilance disciplinary case pending?",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "section_break_fhii",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.vigilance_disciplinary == \"Yes\"",
+   "fieldname": "vigilance_details",
+   "fieldtype": "Small Text",
+   "label": "If Yes, Vigilance Disciplinary Case Details"
+  },
+  {
+   "fieldname": "organization_objection",
+   "fieldtype": "Select",
+   "label": "Whether organization has objection",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "remarks_section",
+   "fieldtype": "Section Break",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "section_break_guiv",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "hrms_approval_workflow_track",
+   "fieldtype": "Table",
+   "label": "hrms_approval_workflow_track",
+   "options": "HRMS Approval Workflow Track"
+  },
+  {
+   "fieldname": "remarks_by_approvers",
+   "fieldtype": "Small Text",
+   "label": "remarks_by_approvers"
+  },
+  {
+   "fetch_from": "employee_id.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "default": "Today",
+   "fieldname": "date_of_request",
+   "fieldtype": "Date",
+   "label": "Date of Request"
+  },
+  {
+   "default": "0",
+   "fieldname": "certificate_generated",
+   "fieldtype": "Check",
+   "label": "certificate_generated"
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "Photo"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-30 17:01:43.330896",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Employee Passport NOC Request",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Employee",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Establishment Officer",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Assistant Establishment Officer",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HRMS Executive Officer",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

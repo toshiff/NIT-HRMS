@@ -1,0 +1,186 @@
+<style>
+body {
+    font-family: Arial;
+    font-size: 12px;
+    position: relative;
+}
+
+/* ===== WATERMARK ===== */
+.draft-watermark {
+    position: fixed;
+
+    top: 50%;
+    left: 50%;
+
+    width: 420px;
+
+    transform: translate(-50%, -50%);
+
+    opacity: 0.15;
+
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+/* ===== CONTENT ABOVE WATERMARK ===== */
+.content {
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== HEADER ===== */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.header img {
+    height: 60px;
+}
+
+.center {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ===== TABLE STYLES ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 4px;
+    vertical-align: top;
+}
+
+.right { text-align: right; }
+.summary { font-weight: bold; }
+</style>
+
+
+<div class="content">
+
+<!-- 🔶 WATERMARK -->
+<img
+    class="draft-watermark"
+    src="/assets/gunthewari/images/nitwatermark.svg"
+/>
+
+<!-- 🔷 HEADER WITH LOGO -->
+<div class="header">
+    <img src="/assets/nit_theme/images/NIT/nit_logo.png" class="logo">
+    <div>
+        <div class="center" style="font-size:18px;">
+            Nagpur Improvement Trust
+        </div>
+        <div class="center">
+            Pay Slip for the Month of {{ doc.start_date.strftime("%b-%Y") }}
+        </div>
+        <div class="center">
+            Section Name : {{ doc.department or "" }}
+        </div>
+    </div>
+</div>
+
+<br>
+
+<table>
+<tr>
+<td><b>Name:</b> {{ doc.employee_name }}</td>
+<td><b>Class:</b> {{ doc.custom_class or "" }}</td>
+</tr>
+<tr>
+<td><b>Pay Scale:</b> {{ doc.custom_pay_scale or "" }}</td>
+<td><b>Designation:</b> {{ doc.designation or "" }}</td>
+</tr>
+<tr>
+<td><b>Present Days:</b> {{ doc.payment_days }}</td>
+<td><b>PAN:</b> {{ doc.pan_number or "" }}</td>
+</tr>
+</table>
+
+<br>
+
+{% set max_rows = [doc.earnings|length, normal_deductions|length, structure_loan_components|length]|max %}
+
+<table>
+<tr>
+<th colspan="2">Gross Payment</th>
+<th colspan="2">Deductions & Investments</th>
+<th colspan="2">Loans & Advances</th>
+<th>Net Pay</th>
+</tr>
+
+{% for i in range(max_rows) %}
+<tr>
+
+<!-- Earnings -->
+<td>{{ doc.earnings[i].salary_component if doc.earnings[i] }}</td>
+<td class="right">{{ "{:,.2f}".format(doc.earnings[i].amount) if doc.earnings[i] }}</td>
+
+<!-- Normal Deductions -->
+<td>
+{% if normal_deductions[i] %}
+    {{ normal_deductions[i].salary_component }}
+{% endif %}
+</td>
+
+<td class="right">
+{% if normal_deductions[i] %}
+    {{ "{:,.2f}".format(normal_deductions[i].amount) }}
+{% endif %}
+</td>
+
+<!-- Loans -->
+<td>
+{% if structure_loan_components[i] %}
+    {{ structure_loan_components[i].salary_component }}
+{% endif %}
+</td>
+
+<td class="right">
+{% if structure_loan_components[i] %}
+    {% set head = structure_loan_components[i].salary_component %}
+    {% set manual_amt = structure_loan_components[i].amount %}
+    {% set emi_amt = loan_emi_components.get(head) %}
+    {{ "{:,.2f}".format(emi_amt if emi_amt is not none else manual_amt) }}
+{% endif %}
+</td>
+
+<!-- Formula Summary -->
+{% if i == 0 %}
+<td rowspan="{{ max_rows }}" style="width:190px;">
+    <table style="width:100%; border-collapse: collapse;">
+        <tr><td class="summary">A = Gross Pay</td><td class="right">{{ "{:,.2f}".format(doc.gross_pay) }}</td></tr>
+        <tr><td class="summary">B = Deductions</td><td class="right">{{ "{:,.2f}".format(total_deductions) }}</td></tr>
+        <tr><td class="summary">C = Loans</td><td class="right">{{ "{:,.2f}".format(total_loans) }}</td></tr>
+        <tr><td class="summary">D = B + C</td><td class="right">{{ "{:,.2f}".format(total_deductions + total_loans) }}</td></tr>
+        <tr><td class="summary">A − D</td><td class="right">{{ "{:,.2f}".format(corrected_net_pay) }}</td></tr>
+    </table>
+</td>
+{% endif %}
+
+</tr>
+{% endfor %}
+
+<tr>
+<th>Gross Pay</th>
+<th class="right">{{ "{:,.2f}".format(doc.gross_pay) }}</th>
+
+<th>Total Deductions</th>
+<th class="right">{{ "{:,.2f}".format(total_deductions) }}</th>
+
+<th>Total Loans & Advances</th>
+<th class="right">{{ "{:,.2f}".format(total_loans) }}</th>
+
+<th></th>
+</tr>
+
+</table>
+
+</div>

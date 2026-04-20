@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "autoname": "format:{commission_name} - ({pay_scale})",
+ "creation": "2026-02-05 14:49:45.588233",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "commission_name",
+  "column_break_hvfr",
+  "effective_from",
+  "column_break_nhjh",
+  "fitment_factor",
+  "column_break_vdhd",
+  "pay_scale_id",
+  "pay_scale",
+  "section_break_rewr",
+  "salary_component"
+ ],
+ "fields": [
+  {
+   "fieldname": "commission_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Commission Name"
+  },
+  {
+   "fieldname": "column_break_hvfr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "effective_from",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Effective From"
+  },
+  {
+   "fieldname": "column_break_nhjh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fitment_factor",
+   "fieldtype": "Percent",
+   "label": "Fitment Factor"
+  },
+  {
+   "fieldname": "section_break_rewr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "Excluding Basic Pay",
+   "fieldname": "salary_component",
+   "fieldtype": "Table",
+   "label": "Salary Component",
+   "options": "Salary Component CT"
+  },
+  {
+   "fieldname": "column_break_vdhd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pay_scale_id",
+   "fieldtype": "Link",
+   "label": "Pay Scale",
+   "options": "Pay Scale"
+  },
+  {
+   "fetch_from": "pay_scale_id.scale",
+   "fetch_if_empty": 1,
+   "fieldname": "pay_scale",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Pay Scale"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-05 22:07:23.959243",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Pay Commission",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

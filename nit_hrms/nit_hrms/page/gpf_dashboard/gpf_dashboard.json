@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2026-02-16 17:20:21.131591",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-02-16 17:20:21.131591",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "gpf-dashboard",
+ "owner": "Administrator",
+ "page_name": "gpf-dashboard",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "GPF Dashboard"
+}

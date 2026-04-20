@@ -1,0 +1,251 @@
+{
+ "actions": [],
+ "autoname": "EPM-.#####",
+ "creation": "2026-01-16 11:32:52.251424",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "column_break_dvnp",
+  "promotion_cycle_name",
+  "employee_promotion_cycle_name",
+  "column_break_qmfc",
+  "promotion_cycle_year",
+  "column_break_qgym",
+  "effective_date",
+  "section_break_xxbw",
+  "meeting_date",
+  "column_break_gacw",
+  "meeting_time",
+  "column_break_ggti",
+  "minutes_of_meeting",
+  "column_break_orun",
+  "chart",
+  "section_break_wzlf",
+  "members",
+  "tab_2_tab",
+  "shortlisted_employees_section",
+  "shortlisted_emp_excel",
+  "shortlisted_employees",
+  "remarks_section",
+  "remarks",
+  "maintainance_section",
+  "hrms_approval_workflow_track",
+  "remarks_by_approvers",
+  "apply_mail_sent",
+  "section_break_ghhd",
+  "column_break_ajkz",
+  "column_break_odjl",
+  "column_break_acld",
+  "action_button",
+  "column_break_xbdk",
+  "column_break_kwti"
+ ],
+ "fields": [
+  {
+   "fieldname": "shortlisted_employees",
+   "fieldtype": "Table",
+   "label": "Shortlisted Employees",
+   "options": "Promotion Candidate CT"
+  },
+  {
+   "fieldname": "meeting_date",
+   "fieldtype": "Date",
+   "label": "Meeting Date"
+  },
+  {
+   "fieldname": "column_break_dvnp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "minutes_of_meeting",
+   "fieldtype": "Attach",
+   "label": "Minutes of Meeting"
+  },
+  {
+   "fieldname": "column_break_qmfc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "chart",
+   "fieldtype": "Attach",
+   "label": "Chart"
+  },
+  {
+   "fieldname": "column_break_qgym",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_wzlf",
+   "fieldtype": "Section Break",
+   "label": "Members"
+  },
+  {
+   "fieldname": "members",
+   "fieldtype": "Table",
+   "label": "Members",
+   "options": "Meeting Members CT"
+  },
+  {
+   "fieldname": "shortlisted_employees_section",
+   "fieldtype": "Section Break",
+   "label": "Shortlisted Employees"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Organization",
+   "options": "Company"
+  },
+  {
+   "fetch_from": "promotion_cycle_name.promotion_cycle_year",
+   "fieldname": "promotion_cycle_year",
+   "fieldtype": "Link",
+   "label": "Promotion Cycle Year",
+   "options": "Fiscal Year"
+  },
+  {
+   "fetch_from": "promotion_cycle_name.effective_date",
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "label": "Effective Date"
+  },
+  {
+   "fieldname": "section_break_xxbw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_gacw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ggti",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_orun",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "promotion_cycle_name.promotion_cycle_name",
+   "fieldname": "employee_promotion_cycle_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Employee Promotion Cycle Name"
+  },
+  {
+   "fieldname": "shortlisted_emp_excel",
+   "fieldtype": "Button",
+   "label": "Export to Excel"
+  },
+  {
+   "fieldname": "tab_2_tab",
+   "fieldtype": "Tab Break",
+   "label": "Shortlisted Employees"
+  },
+  {
+   "fieldname": "hrms_approval_workflow_track",
+   "fieldtype": "Table",
+   "label": "hrms_approval_workflow_track",
+   "options": "HRMS Approval Workflow Track"
+  },
+  {
+   "fieldname": "remarks_by_approvers",
+   "fieldtype": "Small Text",
+   "label": "remarks_by_approvers"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remarks_section",
+   "fieldtype": "Section Break",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "maintainance_section",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Maintainance"
+  },
+  {
+   "fieldname": "promotion_cycle_name",
+   "fieldtype": "Link",
+   "label": "Employee Promotion Cycle",
+   "options": "NIT Employee Promotion"
+  },
+  {
+   "default": "0",
+   "fieldname": "apply_mail_sent",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Apply mail Sent"
+  },
+  {
+   "fieldname": "meeting_time",
+   "fieldtype": "Time",
+   "label": "Meeting Time"
+  },
+  {
+   "fieldname": "section_break_ghhd",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_ajkz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_odjl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_acld",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_button",
+   "fieldtype": "Button",
+   "label": "Action"
+  },
+  {
+   "fieldname": "column_break_xbdk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kwti",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-06 15:13:22.065425",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Promotion Meeting",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "employee_promotion_cycle_name"
+}

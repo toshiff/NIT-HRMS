@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2026-02-20 10:57:51.073657",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-02-20 10:57:51.073657",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "employee-loan-dashbo",
+ "owner": "Administrator",
+ "page_name": "employee-loan-dashbo",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Loan Details"
+}

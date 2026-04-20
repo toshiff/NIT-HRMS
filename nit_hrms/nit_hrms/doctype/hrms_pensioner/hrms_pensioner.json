@@ -1,0 +1,313 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "PENS.#######",
+ "creation": "2026-02-24 12:30:53.277028",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee_details_section",
+  "employee",
+  "date_of_retirement",
+  "column_break_wnad",
+  "ppo_number",
+  "status",
+  "column_break_kczf",
+  "designation",
+  "date_of_birth",
+  "column_break_igrg",
+  "department",
+  "pension_section",
+  "basic_pension",
+  "current_pension",
+  "column_break_vewz",
+  "reduced_pension",
+  "additional_pension",
+  "column_break_wnhy",
+  "family_pension",
+  "gross_pension",
+  "column_break_qjds",
+  "gratuity_amount",
+  "family_pension_start_date",
+  "da_section",
+  "da_percent",
+  "column_break_ovwu",
+  "da_amount",
+  "commutation_section",
+  "commutation_percent",
+  "recovery_end_date",
+  "column_break_xhlj",
+  "commutation_value",
+  "monthly_commutation_recovery",
+  "column_break_fhxg",
+  "commutation_date",
+  "column_break_mwyt",
+  "recovery_years",
+  "bank_details_section",
+  "bank_name",
+  "column_break_zzzh",
+  "branch",
+  "column_break_jaff",
+  "account_number",
+  "recovery_details_section",
+  "recovery_amount",
+  "column_break_guhh",
+  "recovery_end__date"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee_details_section",
+   "fieldtype": "Section Break",
+   "label": "Employee Details"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "date_of_retirement",
+   "fieldtype": "Date",
+   "label": "Date of Retirement"
+  },
+  {
+   "fieldname": "column_break_wnad",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ppo_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "PPO Number"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nDeceased"
+  },
+  {
+   "fieldname": "column_break_kczf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Data",
+   "label": "Designation"
+  },
+  {
+   "fieldname": "column_break_igrg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Department"
+  },
+  {
+   "fieldname": "pension_section",
+   "fieldtype": "Section Break",
+   "label": "Pension"
+  },
+  {
+   "fieldname": "basic_pension",
+   "fieldtype": "Currency",
+   "label": "Basic Pension"
+  },
+  {
+   "fieldname": "column_break_vewz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reduced_pension",
+   "fieldtype": "Currency",
+   "label": "Reduced Pension"
+  },
+  {
+   "fieldname": "column_break_wnhy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "family_pension",
+   "fieldtype": "Currency",
+   "label": "Family Pension"
+  },
+  {
+   "fieldname": "column_break_qjds",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gratuity_amount",
+   "fieldtype": "Currency",
+   "label": "Gratuity Amount"
+  },
+  {
+   "fieldname": "current_pension",
+   "fieldtype": "Currency",
+   "label": "Current Pension"
+  },
+  {
+   "fieldname": "da_section",
+   "fieldtype": "Section Break",
+   "label": "DA"
+  },
+  {
+   "fieldname": "da_percent",
+   "fieldtype": "Percent",
+   "label": "DA Percent"
+  },
+  {
+   "fieldname": "column_break_ovwu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "da_amount",
+   "fieldtype": "Currency",
+   "label": "DA Amount"
+  },
+  {
+   "fieldname": "bank_details_section",
+   "fieldtype": "Section Break",
+   "label": "Bank Details"
+  },
+  {
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name"
+  },
+  {
+   "fieldname": "column_break_zzzh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Data",
+   "label": "Branch"
+  },
+  {
+   "fieldname": "column_break_jaff",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "account_number",
+   "fieldtype": "Data",
+   "label": "Account Number"
+  },
+  {
+   "fieldname": "recovery_details_section",
+   "fieldtype": "Section Break",
+   "label": "Recovery Details"
+  },
+  {
+   "fieldname": "recovery_amount",
+   "fieldtype": "Currency",
+   "label": "Recovery Amount"
+  },
+  {
+   "fieldname": "column_break_guhh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "recovery_end_date",
+   "fieldtype": "Date",
+   "label": "Recovery End Date"
+  },
+  {
+   "fieldname": "commutation_section",
+   "fieldtype": "Section Break",
+   "label": "Commutation"
+  },
+  {
+   "fieldname": "commutation_percent",
+   "fieldtype": "Percent",
+   "label": "Commutation Percent"
+  },
+  {
+   "fieldname": "column_break_xhlj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "commutation_value",
+   "fieldtype": "Currency",
+   "label": "Commutation Value"
+  },
+  {
+   "fieldname": "monthly_commutation_recovery",
+   "fieldtype": "Currency",
+   "label": "Monthly Commutation Recovery"
+  },
+  {
+   "fieldname": "column_break_fhxg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "commutation_date",
+   "fieldtype": "Date",
+   "label": "Commutation Date"
+  },
+  {
+   "fieldname": "column_break_mwyt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "recovery_years",
+   "fieldtype": "Int",
+   "label": "Recovery Years"
+  },
+  {
+   "fieldname": "recovery_end__date",
+   "fieldtype": "Date",
+   "label": "Recovery End Date"
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "additional_pension",
+   "fieldtype": "Currency",
+   "label": "Additional Pension"
+  },
+  {
+   "fieldname": "gross_pension",
+   "fieldtype": "Currency",
+   "label": "Gross Pension"
+  },
+  {
+   "fieldname": "family_pension_start_date",
+   "fieldtype": "Date",
+   "label": "Family Pension Start Date"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-25 10:17:01.948766",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "HRMS Pensioner",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

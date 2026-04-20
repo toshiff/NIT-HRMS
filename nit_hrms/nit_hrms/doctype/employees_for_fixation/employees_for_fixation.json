@@ -1,0 +1,86 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-05 15:53:31.689958",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "cuurent_salary_structure",
+  "old_basic",
+  "new_basic",
+  "total_arrear",
+  "dcps_arrear",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name"
+  },
+  {
+   "fieldname": "cuurent_salary_structure",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cuurent Salary Structure"
+  },
+  {
+   "fieldname": "old_basic",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Old Basic"
+  },
+  {
+   "fieldname": "new_basic",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "New Basic"
+  },
+  {
+   "fieldname": "total_arrear",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Arrear"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "\nPending\nDone"
+  },
+  {
+   "fieldname": "dcps_arrear",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "DCPS Arrear"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-14 12:49:42.843483",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Employees for Fixation",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

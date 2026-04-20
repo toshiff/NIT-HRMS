@@ -1,0 +1,99 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-23 12:21:58.547031",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "basic_percent",
+  "family_percent",
+  "max_commutation",
+  "gratuity_multiplier",
+  "comm_factor",
+  "gratuity_ceiling",
+  "max_qs_years",
+  "half_year_rounding",
+  "recovery_years",
+  "restore_after"
+ ],
+ "fields": [
+  {
+   "fieldname": "basic_percent",
+   "fieldtype": "Percent",
+   "label": "Basic Pension %"
+  },
+  {
+   "fieldname": "family_percent",
+   "fieldtype": "Percent",
+   "label": "Family Pension %"
+  },
+  {
+   "fieldname": "max_commutation",
+   "fieldtype": "Percent",
+   "label": "Max Commutation %"
+  },
+  {
+   "fieldname": "gratuity_multiplier",
+   "fieldtype": "Float",
+   "label": "Gratuity Multiplier"
+  },
+  {
+   "fieldname": "comm_factor",
+   "fieldtype": "Float",
+   "label": "Commutation Factor"
+  },
+  {
+   "fieldname": "gratuity_ceiling",
+   "fieldtype": "Currency",
+   "label": "Gratuity Ceiling"
+  },
+  {
+   "fieldname": "max_qs_years",
+   "fieldtype": "Int",
+   "label": "Max Qualifying Service"
+  },
+  {
+   "default": "1",
+   "fieldname": "half_year_rounding",
+   "fieldtype": "Check",
+   "label": "Half-Year Rounding"
+  },
+  {
+   "fieldname": "recovery_years",
+   "fieldtype": "Int",
+   "label": "Recovery Years\t"
+  },
+  {
+   "default": "1",
+   "fieldname": "restore_after",
+   "fieldtype": "Check",
+   "label": "Restore After Recovery"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-02-24 12:15:07.076993",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "HRMS Pension Rule Master",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

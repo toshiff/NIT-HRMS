@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2026-01-12 16:18:25.324346",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-01-14 10:53:16.555764",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "hrms-performance-app",
+ "owner": "Administrator",
+ "page_name": "hrms-performance-app",
+ "roles": [
+  {
+   "role": "Establishment Officer"
+  },
+  {
+   "role": "Reporting Officer"
+  },
+  {
+   "role": "Reviewing Officer"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "HRMS Performance Appraisal Approval"
+}

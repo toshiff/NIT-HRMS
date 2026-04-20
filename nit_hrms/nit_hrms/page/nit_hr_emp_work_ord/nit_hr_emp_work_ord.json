@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2026-01-19 16:32:46.636653",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-01-19 16:32:46.636653",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "nit-hr-emp-work-ord",
+ "owner": "Administrator",
+ "page_name": "nit-hr-emp-work-ord",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Employee Promotion Work Order"
+}

@@ -1,0 +1,381 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "HEP.######",
+ "creation": "2026-01-28 14:56:38.923100",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee_details_section",
+  "employee_id",
+  "employee_grade",
+  "date_of_request",
+  "column_break_yejj",
+  "employee_name",
+  "date_of_joining",
+  "company",
+  "column_break_eosd",
+  "department",
+  "column_break_niai",
+  "designation",
+  "education_details_section",
+  "course__degree_name",
+  "university",
+  "university_address",
+  "study_leave_req",
+  "leave_req_days",
+  "column_break_hlvg",
+  "level_of_study",
+  "course_duration_from",
+  "mode_of_study",
+  "column_break_eisz",
+  "field__specialization",
+  "course_duration_to",
+  "section_break_xfan",
+  "details_of_timing_adjustment",
+  "required_attachments_section",
+  "admission_letter",
+  "admission_letter_html",
+  "service_record",
+  "service_record_html",
+  "column_break_uwgm",
+  "course_prospectus",
+  "course_prospectus_html",
+  "other_document",
+  "column_break_ymvp",
+  "university_recognition_proof",
+  "university_recognition_proof_html",
+  "remarks_section",
+  "remark",
+  "section_break_vvwr",
+  "hrms_approval_workflow_track",
+  "remarks_by_approvers"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee_details_section",
+   "fieldtype": "Section Break",
+   "label": "Employee Details"
+  },
+  {
+   "fieldname": "employee_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee ID",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee_id.grade",
+   "fieldname": "employee_grade",
+   "fieldtype": "Link",
+   "label": "Employee Grade",
+   "options": "Employee Grade"
+  },
+  {
+   "fieldname": "column_break_yejj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee_id.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name"
+  },
+  {
+   "default": "Today",
+   "fieldname": "date_of_request",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date of Request",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_eosd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee_id.department",
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "column_break_niai",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee_id.designation",
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "label": "Designation",
+   "options": "Designation"
+  },
+  {
+   "fieldname": "education_details_section",
+   "fieldtype": "Section Break",
+   "label": "Education Details"
+  },
+  {
+   "fieldname": "course__degree_name",
+   "fieldtype": "Data",
+   "label": "Course / Degree Name"
+  },
+  {
+   "fieldname": "university",
+   "fieldtype": "Data",
+   "label": "University / Institute"
+  },
+  {
+   "fieldname": "university_address",
+   "fieldtype": "Small Text",
+   "label": "University / Institute Address"
+  },
+  {
+   "fieldname": "column_break_hlvg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "level_of_study",
+   "fieldtype": "Select",
+   "label": "Level of Study",
+   "options": "\nDiploma\nUG\nPG\nPhD\nCertification\nOther"
+  },
+  {
+   "fieldname": "course_duration_from",
+   "fieldtype": "Date",
+   "label": "Course Duration (From)"
+  },
+  {
+   "fieldname": "column_break_eisz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "field__specialization",
+   "fieldtype": "Data",
+   "label": "Field / Specialization"
+  },
+  {
+   "fieldname": "course_duration_to",
+   "fieldtype": "Date",
+   "label": "Course Duration (To)"
+  },
+  {
+   "fetch_from": "employee_id.date_of_joining",
+   "fieldname": "date_of_joining",
+   "fieldtype": "Date",
+   "label": "Date of Joining"
+  },
+  {
+   "fieldname": "study_leave_req",
+   "fieldtype": "Select",
+   "label": "Study Leave Required?",
+   "options": "\nYes\nNo"
+  },
+  {
+   "depends_on": "eval:doc.study_leave_req == \"Yes\"",
+   "fieldname": "leave_req_days",
+   "fieldtype": "Int",
+   "label": "If leave required, number of days"
+  },
+  {
+   "fieldname": "mode_of_study",
+   "fieldtype": "Select",
+   "label": "Mode of Study",
+   "options": "\nRegular\nDistance\nOnline\nEvening\nWeekend"
+  },
+  {
+   "fieldname": "section_break_xfan",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details_of_timing_adjustment",
+   "fieldtype": "Small Text",
+   "label": "Details of timing adjustment"
+  },
+  {
+   "fieldname": "required_attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Required Attachments"
+  },
+  {
+   "fieldname": "admission_letter",
+   "fieldtype": "Attach",
+   "label": "Admission Letter"
+  },
+  {
+   "fieldname": "service_record",
+   "fieldtype": "Attach",
+   "label": "Service Record / Last ACR copy\tAttach"
+  },
+  {
+   "fieldname": "column_break_uwgm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "course_prospectus",
+   "fieldtype": "Attach",
+   "label": "Course Prospectus"
+  },
+  {
+   "fieldname": "column_break_ymvp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "university_recognition_proof",
+   "fieldtype": "Attach",
+   "label": "University Recognition Proof"
+  },
+  {
+   "fieldname": "remarks_section",
+   "fieldtype": "Section Break",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "hrms_approval_workflow_track",
+   "fieldtype": "Table",
+   "label": "hrms_approval_workflow_track",
+   "options": "HRMS Approval Workflow Track"
+  },
+  {
+   "fieldname": "remarks_by_approvers",
+   "fieldtype": "Small Text",
+   "label": "remarks_by_approvers"
+  },
+  {
+   "fieldname": "section_break_vvwr",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fetch_from": "employee_id.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "other_document",
+   "fieldtype": "Attach",
+   "label": "Other Document"
+  },
+  {
+   "fieldname": "admission_letter_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "service_record_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "course_prospectus_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "university_recognition_proof_html",
+   "fieldtype": "HTML"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-30 14:58:35.450061",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Higher Education Permission Request",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Assistant Establishment Officer",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Employee",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Establishment Officer",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HRMS Executive Officer",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HRMS General Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HRMS Chairman",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

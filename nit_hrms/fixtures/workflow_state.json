@@ -1,0 +1,137 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-30 11:48:46.915549",
+  "name": "Send To Assistant Establishment Officer",
+  "style": "",
+  "workflow_state_name": "Send To Assistant Establishment Officer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-28 15:48:53.306874",
+  "name": "Send To Establishment Department",
+  "style": "",
+  "workflow_state_name": "Send To Establishment Department"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-21 10:09:51.427444",
+  "name": "Forwarded to Establishment Officer",
+  "style": "",
+  "workflow_state_name": "Forwarded to Establishment Officer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-21 10:16:46.798631",
+  "name": "Forwarded to Executive Officer",
+  "style": "",
+  "workflow_state_name": "Forwarded to Executive Officer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-21 10:16:46.798631",
+  "name": "Forwarded to Executive Officer",
+  "style": "",
+  "workflow_state_name": "Forwarded to Executive Officer"
+ },
+  {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-21 10:16:46.798631",
+  "name": "Forwarded to Chairman",
+  "style": "",
+  "workflow_state_name": "Forwarded to Chairman"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-12 15:35:17.920504",
+  "name": "Draft",
+  "style": "Info",
+  "workflow_state_name": "Draft"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-12 15:35:54.096999",
+  "name": "Pending At Employee",
+  "style": "Info",
+  "workflow_state_name": "Pending At Employee"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-12 15:28:00.466217",
+  "name": "Pending At Reporting Officer",
+  "style": "Info",
+  "workflow_state_name": "Pending At Reporting Officer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-12 15:36:11.780166",
+  "name": "Pending At Reviewing Officer",
+  "style": "Primary",
+  "workflow_state_name": "Pending At Reviewing Officer"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-12 15:34:51.715275",
+  "name": "Completed",
+  "style": "Success",
+  "workflow_state_name": "Completed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-21 10:14:45.617866",
+  "name": "Forwarded to General Manager",
+  "style": "",
+  "workflow_state_name": "Forwarded to General Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-26 11:18:15.471709",
+  "name": "Pending Approval",
+  "style": "",
+  "workflow_state_name": "Pending Approval"
+ },
+  {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-31 12:39:15.471709",
+  "name": "On Hold by Establishment Officer",
+  "style": "",
+  "workflow_state_name": "On Hold by Establishment Officer"
+ },
+{
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-31 12:39:15.471709",
+  "name": "On Hold Executive Officer",
+  "style": "",
+  "workflow_state_name": "On Hold Executive Officer"
+ }
+]

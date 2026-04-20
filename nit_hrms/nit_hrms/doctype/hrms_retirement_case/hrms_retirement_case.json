@@ -1,0 +1,454 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "RET.######",
+ "creation": "2026-02-23 14:37:39.386787",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee_details_section",
+  "employee_id",
+  "date_of_joining",
+  "date_of_permanent",
+  "column_break_lksq",
+  "employee_name",
+  "retirement_date",
+  "company",
+  "column_break_jbmz",
+  "department",
+  "column_break_rvrd",
+  "designation",
+  "service_details_section",
+  "service_years",
+  "service_months",
+  "service_days",
+  "ppo_number",
+  "qs_month",
+  "column_break_vxue",
+  "pension_type",
+  "non_qualifying_years",
+  "qs_years",
+  "qs_days",
+  "pay_details_section",
+  "last_basic_pay",
+  "column_break_nqfs",
+  "avg_pay_from",
+  "column_break_szxn",
+  "avg_pay_to",
+  "section_break_ixis",
+  "commutation_percent",
+  "column_break_ksph",
+  "gratuity_applicable",
+  "bank_details_section",
+  "bank_name",
+  "column_break_bgjq",
+  "branch",
+  "column_break_vrjc",
+  "account_number",
+  "pension_section",
+  "pension_avg_pay",
+  "column_break_vnnv",
+  "pension_last_pay",
+  "column_break_zxvh",
+  "basic_pension",
+  "section_break_yory",
+  "family_pension",
+  "commutation_value",
+  "column_break_kjly",
+  "reduced_pension",
+  "column_break_rndc",
+  "gratuity_amount",
+  "section_break_mhzb",
+  "pay_details",
+  "section_break_svtt",
+  "recoveries",
+  "total_recovery",
+  "net_payable",
+  "section_break_lcrn",
+  "remarks",
+  "section_break_uvcv",
+  "remarks_by_approvers",
+  "section_break_aljo",
+  "hrms_approval_workflow_track",
+  "section_break_zpnn",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_zpnn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "HRMS Retirement Case",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "employee_details_section",
+   "fieldtype": "Section Break",
+   "label": "Employee Details"
+  },
+  {
+   "fieldname": "employee_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee ID",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "column_break_lksq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee_id.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name"
+  },
+  {
+   "fieldname": "column_break_jbmz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee_id.department",
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "column_break_rvrd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee_id.designation",
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "label": "Designation",
+   "options": "Designation"
+  },
+  {
+   "fieldname": "service_details_section",
+   "fieldtype": "Section Break",
+   "label": "Service Details"
+  },
+  {
+   "fetch_from": "employee_id.date_of_retirement",
+   "fieldname": "retirement_date",
+   "fieldtype": "Date",
+   "label": "Date of Retirement"
+  },
+  {
+   "fieldname": "column_break_vxue",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.qs_years",
+   "fieldname": "qs_years",
+   "fieldtype": "Int",
+   "label": "Qualification Service Year"
+  },
+  {
+   "fieldname": "pay_details_section",
+   "fieldtype": "Section Break",
+   "label": "Pay Details"
+  },
+  {
+   "fieldname": "last_basic_pay",
+   "fieldtype": "Currency",
+   "label": "Last Basic Pay"
+  },
+  {
+   "fieldname": "column_break_nqfs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ixis",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "commutation_percent",
+   "fieldtype": "Percent",
+   "label": "Commutation Percent"
+  },
+  {
+   "fieldname": "column_break_ksph",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "gratuity_applicable",
+   "fieldtype": "Check",
+   "label": "Gratuity Applicable"
+  },
+  {
+   "fieldname": "section_break_yory",
+   "fieldtype": "Section Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "basic_pension",
+   "fieldtype": "Currency",
+   "label": "Basic Pension",
+   "read_only": 1
+  },
+  {
+   "fieldname": "commutation_value",
+   "fieldtype": "Currency",
+   "label": "Commutation Value",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_kjly",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "family_pension",
+   "fieldtype": "Currency",
+   "label": "Family Pension",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gratuity_amount",
+   "fieldtype": "Currency",
+   "label": "Gratuity Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_rndc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reduced_pension",
+   "fieldtype": "Currency",
+   "label": "Reduced Pension",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ppo_number",
+   "fieldtype": "Data",
+   "label": "PPO Number"
+  },
+  {
+   "fieldname": "pension_type",
+   "fieldtype": "Select",
+   "label": "Pension Type",
+   "options": "\nSuperannuation\nVoluntary Retirement\nCompulsory Retirement\nInvalid Pension\nDeath in Service\nFamily Pension"
+  },
+  {
+   "fetch_from": "employee_id.date_of_joining",
+   "fieldname": "date_of_joining",
+   "fieldtype": "Date",
+   "label": "Date of Joining"
+  },
+  {
+   "depends_on": "eval:doc.non_qualifying_years",
+   "fieldname": "non_qualifying_years",
+   "fieldtype": "Int",
+   "label": "Non Qualifying Years"
+  },
+  {
+   "depends_on": "eval:doc.qs_month",
+   "fieldname": "qs_month",
+   "fieldtype": "Int",
+   "label": "Qualification Service Month"
+  },
+  {
+   "depends_on": "eval:doc.qs_days",
+   "fieldname": "qs_days",
+   "fieldtype": "Int",
+   "label": "Qualification Service Days"
+  },
+  {
+   "fieldname": "bank_details_section",
+   "fieldtype": "Section Break",
+   "label": "Bank Details"
+  },
+  {
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank name"
+  },
+  {
+   "fieldname": "column_break_bgjq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Data",
+   "label": "Branch"
+  },
+  {
+   "fieldname": "column_break_vrjc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "account_number",
+   "fieldtype": "Data",
+   "label": "Account Number"
+  },
+  {
+   "fetch_from": "employee_id.custom_date_of_permanent",
+   "fieldname": "date_of_permanent",
+   "fieldtype": "Date",
+   "label": "Date of Permanent"
+  },
+  {
+   "fieldname": "service_years",
+   "fieldtype": "Int",
+   "label": "Service Years"
+  },
+  {
+   "fieldname": "service_months",
+   "fieldtype": "Int",
+   "label": "Service Months"
+  },
+  {
+   "fieldname": "service_days",
+   "fieldtype": "Int",
+   "label": "Service Days"
+  },
+  {
+   "fieldname": "avg_pay_from",
+   "fieldtype": "Date",
+   "label": "Avg Pay From"
+  },
+  {
+   "fieldname": "column_break_szxn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "avg_pay_to",
+   "fieldtype": "Date",
+   "label": "Avg Pay To"
+  },
+  {
+   "fieldname": "pension_section",
+   "fieldtype": "Section Break",
+   "label": "Pension"
+  },
+  {
+   "fieldname": "pension_avg_pay",
+   "fieldtype": "Currency",
+   "label": "Pension (Avg Pay)"
+  },
+  {
+   "fieldname": "column_break_vnnv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pension_last_pay",
+   "fieldtype": "Currency",
+   "label": "Pension (Last Pay)"
+  },
+  {
+   "fieldname": "column_break_zxvh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_mhzb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pay_details",
+   "fieldtype": "Table",
+   "label": "Last 10 Months Pay",
+   "options": "HRMS Retirement Pay Detail",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_svtt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "recoveries",
+   "fieldtype": "Table",
+   "label": "Recoveries",
+   "options": "HRMS Retirement Recovery"
+  },
+  {
+   "fieldname": "total_recovery",
+   "fieldtype": "Currency",
+   "label": "Total Recovery"
+  },
+  {
+   "fieldname": "net_payable",
+   "fieldtype": "Currency",
+   "label": "Net Payable"
+  },
+  {
+   "fieldname": "section_break_aljo",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "section_break_lcrn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "hrms_approval_workflow_track",
+   "fieldtype": "Table",
+   "hidden": 1,
+   "options": "HRMS Approval Workflow Track"
+  },
+  {
+   "fieldname": "section_break_uvcv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks_by_approvers",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "remarks_by_approvers"
+  },
+  {
+   "fetch_from": "employee_id.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Company",
+   "options": "Company"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-03-02 11:05:16.066888",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "HRMS Retirement Case",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

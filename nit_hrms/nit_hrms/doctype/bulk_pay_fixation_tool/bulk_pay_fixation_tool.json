@@ -1,0 +1,335 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "FIX.#####",
+ "creation": "2026-02-05 23:18:26.750100",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "column_break_ikpb",
+  "column_break_hwoo",
+  "column_break_vtgy",
+  "section_break_vzvu",
+  "new_pay_commission",
+  "column_break_bybw",
+  "effective_date",
+  "column_break_gzwd",
+  "arrear_till_date",
+  "column_break_woic",
+  "pay_scale_id",
+  "pay_scale",
+  "section_break_nimc",
+  "arrear_payment_type",
+  "arrear_salary_component",
+  "column_break_eoyn",
+  "no_of_installments",
+  "is_calculated",
+  "column_break_nrtz",
+  "installment_start_date",
+  "is_processed",
+  "column_break_gpje",
+  "payroll_date",
+  "section_break_vqnf",
+  "installment_plan",
+  "filters_section",
+  "department",
+  "column_break_holk",
+  "designation",
+  "column_break_vwde",
+  "grade",
+  "column_break_jxij",
+  "section_break_lcdk",
+  "get_employees",
+  "column_break_ivle",
+  "column_break_wnmr",
+  "column_break_svei",
+  "section_break_qgco",
+  "employee_fixation",
+  "section_break_eufi",
+  "column_break_gaae",
+  "column_break_dgyt",
+  "column_break_ykpv",
+  "calculate_fixation",
+  "column_break_mohl",
+  "process_fixation",
+  "section_break_whpr",
+  "hrms_approval_workflow_track"
+ ],
+ "fields": [
+  {
+   "fieldname": "new_pay_commission",
+   "fieldtype": "Link",
+   "label": "New Pay Commission",
+   "options": "Pay Commission"
+  },
+  {
+   "fieldname": "column_break_bybw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "label": "Effective Date"
+  },
+  {
+   "fieldname": "column_break_gzwd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "arrear_till_date",
+   "fieldtype": "Date",
+   "label": "Arrear Till Date"
+  },
+  {
+   "fieldname": "column_break_woic",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "new_pay_commission.pay_scale_id",
+   "fieldname": "pay_scale_id",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Pay Scale ID",
+   "options": "Pay Scale",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "pay_scale_id.scale",
+   "fetch_if_empty": 1,
+   "fieldname": "pay_scale",
+   "fieldtype": "Data",
+   "label": "Pay Scale",
+   "read_only": 1
+  },
+  {
+   "fieldname": "filters_section",
+   "fieldtype": "Section Break",
+   "label": "Filters"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "column_break_holk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Designation",
+   "options": "Designation"
+  },
+  {
+   "fieldname": "column_break_vwde",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Grade",
+   "options": "Employee Grade"
+  },
+  {
+   "fieldname": "column_break_jxij",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_lcdk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "get_employees",
+   "fieldtype": "Button",
+   "label": "Get Employees"
+  },
+  {
+   "fieldname": "column_break_ivle",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wnmr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_svei",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_qgco",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "employee_fixation",
+   "fieldtype": "Table",
+   "label": "Employee Fixation",
+   "options": "Employees for Fixation"
+  },
+  {
+   "fieldname": "section_break_eufi",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "column_break_gaae",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_dgyt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ykpv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "calculate_fixation",
+   "fieldtype": "Button",
+   "label": "Calculate Fixation"
+  },
+  {
+   "fieldname": "column_break_mohl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "process_fixation",
+   "fieldtype": "Button",
+   "label": "Process Fixation"
+  },
+  {
+   "fieldname": "section_break_nimc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "arrear_payment_type",
+   "fieldtype": "Select",
+   "label": "Arrear Payment Type",
+   "options": "\nLump Sum\nInstallment"
+  },
+  {
+   "fieldname": "column_break_eoyn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "no_of_installments",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Number of Installment"
+  },
+  {
+   "fieldname": "column_break_nrtz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "installment_start_date",
+   "fieldtype": "Date",
+   "hidden": 1,
+   "label": "Installment Start Date"
+  },
+  {
+   "fieldname": "column_break_gpje",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payroll_date",
+   "fieldtype": "Date",
+   "hidden": 1,
+   "label": "Payroll Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_calculated",
+   "fieldtype": "Check",
+   "label": "Is Calculated"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_processed",
+   "fieldtype": "Check",
+   "label": "Is Processed"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "column_break_ikpb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hwoo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vtgy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_vzvu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_whpr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "hrms_approval_workflow_track",
+   "fieldtype": "Table",
+   "hidden": 1,
+   "label": "hrms_approval_workflow_track",
+   "options": "HRMS Approval Workflow Track"
+  },
+  {
+   "fieldname": "arrear_salary_component",
+   "fieldtype": "Link",
+   "label": "Arrear Salary Component",
+   "options": "Salary Component"
+  },
+  {
+   "fieldname": "section_break_vqnf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.arrear_payment_type == \"Installment\"",
+   "fieldname": "installment_plan",
+   "fieldtype": "Table",
+   "label": "Installment Plan",
+   "options": "Installment Plan"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-14 15:41:11.998064",
+ "modified_by": "Administrator",
+ "module": "NIT HRMS",
+ "name": "Bulk Pay Fixation Tool",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
